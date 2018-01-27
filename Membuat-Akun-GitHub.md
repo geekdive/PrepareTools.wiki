@@ -15,4 +15,35 @@ GitHub mempunyai sebuah `maskot` yang bernama `Octocat`, `seekor kucing dengan l
 
 Sumber: [CandraLab](https://www.candra.web.id/pengenalan-github-untuk-pemula/), [WiKi](https://id.wikipedia.org/wiki/GitHub)
 
-### Step 1: 
+### Step 1: Membuat Akun GitHub
+Pertama buka Google dan cari dengan keyword `GitHub.com`, seperti pada gambar dibawah ini:
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/1.PNG)
+
+Setelah masuk ke halaman website `GitHub`, kemudian pilih `Sign Up` seperti pada gambar dibawah ini:
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/2.PNG)
+
+Setelah itu teman-teman akan diajak ke `form` pendaftaran untuk membuat akun `GitHub` ini, Isi seperti pada gambar dibawah ini:
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/3.PNG)
+
+Selanjutnya teman-teman klik tombol `Create an Account`, dan langsung akan diarahkan ke halaman selanjutnya untuk meimilih `Account` yang berbayar atau yang `gratis`. Pilih yang `Free` aja seperti pada gambar dibawah ini:
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/4.PNG)
+
+Jika sudah kemudian klik tombol `Continue` dan akan langsung diarahkan ke halaman dimana teman-teman harus memilih sesuai dengan yang teman-teman kapasitaskan, misalkan seperti pada gambar berikut:
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/5.PNG)
+
+Jika sudah klik tombol `Submit` untuk memproses pembuatan akun dan hasil nya akan seperti pada gambar berikut:
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/6.PNG)
+
+Jika sudah masuk ke akun `GMail, Microsoft, Yahoo atau Akun Email` yang temen-temen masukkan ketika mengisi `form` didepan, jika sudah kemudian `confirm` pembuatan akun seperti pada gambar dibawah ini:
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/11.PNG)
+
+Setelah itu akan di proses dan akan langsung di arahkan kehalaman akun GitHub kita dengan notifikasi berhasil di konfirmasi
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/13.PNG)
