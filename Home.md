@@ -20,4 +20,4 @@ Jika terjadi masalah bisa di buat `review`nya agar bisa dibantu dengan membuat i
 
 - Bagaimana Membuat / Mengirikan Issue ke Kolom Issues [(*Silahkan klik link ini)]()
 
-> `Note:` Pada saat membuat 'Issue' kita harus sudah memiliki akun 'GitHub' sebelumnya, jika ada yang `belum` memiliki `akun GitHub` dan ingin melihat cara pembuatan akunnya [(*Silahkan klik link ini)]()
+**Note:** <br>`Pada saat membuat **Issue** kita harus sudah memiliki akun GitHub sebelumnya, jika ada yang **belum** memiliki akun GitHub dan ingin melihat cara pembuatan akunnya` [(*Silahkan klik link ini)]()
