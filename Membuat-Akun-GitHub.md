@@ -44,6 +44,16 @@ Jika sudah masuk ke akun `GMail, Microsoft, Yahoo atau Akun Email` yang temen-te
 
 ![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/11.PNG)
 
-Setelah itu akan di proses dan akan langsung di arahkan kehalaman akun GitHub kita dengan notifikasi berhasil di konfirmasi
+Setelah itu akan di `proses` dan akan langsung di arahkan kehalaman akun `GitHub` kita dengan notifikasi berhasil di `konfirmasi`
 
 ![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/13.PNG)
+
+Dan kemudian coba masuk ke Akun GitHub, seperti pada gambar dibawah ini
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/7.png)
+
+dan This is it, Account kamu udah terbuat, seperti pada gambar berikut:
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/createaccgithub/14.PNG)
+
+Done.
