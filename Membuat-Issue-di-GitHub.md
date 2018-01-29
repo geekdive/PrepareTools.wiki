@@ -42,4 +42,12 @@ Done.
 
 ![](https://github.com/septiyadii/PrepareTools/blob/master/pic/create-issue/pic10.png)
 
+Jika teman-teman ingin `kommentar/tahu solusi` dari masalahnya silahkan isi di kolom komentar dengan menambahkannya seperti dibawah ini
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/create-issue/pic11.png)
+
+dan jika sudah selesai akan tampil seperti berikut:
+
+![](https://github.com/septiyadii/PrepareTools/blob/master/pic/create-issue/pic12.png)
+
 Silahkan gunakan fasilitas ini dengan bijak terima kasih. **Asep Septiadi**
